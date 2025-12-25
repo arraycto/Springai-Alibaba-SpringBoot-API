@@ -5,7 +5,9 @@
 
 ## 🚀 课程亮点与价值
 
-源码对应的教程（以下任选其一，需要自取）：
+
+
+### 源码对应的教程（以下任选其一，需要自取）：
 
 B站：https://www.bilibili.com/cheese/play/ss537533106
 
@@ -13,7 +15,9 @@ B站：https://www.bilibili.com/cheese/play/ss537533106
 
 51CTO：https://edu.51cto.com/course/39658.html
 
+前端：https://github.com/arraycto/Springai-Alibaba-SpringBoot-Vue.git
 
+后端：https://bgithub.xyz/arraycto/Springai-Alibaba-SpringBoot-API.git
 
 ### 💎 课程核心价值
 
