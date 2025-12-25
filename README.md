@@ -1,8 +1,22 @@
 # SpringBoot3+SpringAI+SpringAI Alibaba等整合教程
 
+
+
+
 ## 🚀 课程亮点与价值
 
+源码对应的教程（以下任选其一，需要自取）：
+
+B站：https://www.bilibili.com/cheese/play/ss537533106
+
+网易云课堂：https://study.163.com/course/courseMain.htm?courseId=1213833867&share=2&shareId=1023275352
+
+51CTO：https://edu.51cto.com/course/39658.html
+
+
+
 ### 💎 课程核心价值
+
 **10天掌握企业级AI应用开发，薪资提升+**
 
 ### 🌟 五大课程亮点
@@ -117,7 +131,7 @@
     https://cloud.siliconflow.cn/me/models
     
     ![大模型清单](大模型清单.jpg)
- 
+
 ### 数据库
 - **MySQL 8.0** - 关系型数据库
 - **JPA/Hibernate** - ORM框架
